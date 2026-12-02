@@ -84,7 +84,7 @@ A library management application featuring an AI-powered chatbot and book manage
 <details>
 <summary><b>04 — PERSONAL PORTFOLIO</b> | Creative Development</summary>
 
-A storytelling-driven portfolio exploring my journey, projects and identity as a developer and designer.
+A storytelling-driven portfolio exploring my journey, projects and identity as an developer and designer.
 
 **Focus:** Next.js · Tailwind CSS · Motion · Creative UI
 
