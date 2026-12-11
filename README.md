@@ -13,7 +13,7 @@
 
 <br/>
 
-[![Portfolio0](https://img.shields.io/badge/PORTFOLIO-00D4A0?style=for-the-badge&logo=vercel&logoColor=black)](https://chinmoyk-ie.chinmoykk3.workers.dev/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00D4A0?style=for-the-badge&logo=vercel&logoColor=black)](https://chinmoyk-ie.chinmoykk3.workers.dev/)
 [![Email](https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Chinmoykk3@gmail.com)
 [![Twitter](https://img.shields.io/badge/TWITTER-111111?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/kkchinmoy)
 
